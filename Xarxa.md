@@ -1,1 +1,1 @@
-Welcome to the Xarxa wiki!
+Informació de la xarxa de dades de l'institut La Pineda
